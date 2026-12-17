@@ -4,7 +4,7 @@
 
 공공서비스 운영·행정 실무와 디지털 프로젝트 경험을 바탕으로 사용자 중심의 서비스와 업무 개선을 고민합니다.
 
-[Portfolio Website ↗](https://portfolio-two-flax-79.vercel.app/) · [Selected Works ↗](https://github.com/yeeun-lee-bit/yeeun-portfolio)
+[Portfolio Website ↗](https://portfolio-two-flax-79.vercel.app/) 
 
 ---
 
