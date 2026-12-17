@@ -1,27 +1,62 @@
-# Hi, I'm Yeeun Lee
+<div align="center">
 
-### Digital Service Planning · AI-enabled Services
+# YEEUN LEE
 
-기술과 데이터를 연결해 실용적인 디지털 서비스를 기획하고 구현하는 데 관심이 있습니다.
+**Public Service · Digital Planning · Data & AI**
 
-## About Me
+*Connecting people, public services and technology.*
 
-- Interested in digital service planning and UX
-- Exploring data analysis and AI applications
-- Building web and app projects to solve real-world problems
-- Interested in public-sector IT and digital transformation
-- Expanding into video editing and visual storytelling
+현장을 이해하고, 기술을 연결하며, 더 나은 서비스를 설계합니다.
 
-## Areas of Interest
+[**Portfolio ↗**](https://portfolio-two-flax-79.vercel.app/)　·　[Professional Profile ↗](https://github.com/yeeun-lee-bit/yeeun-portfolio)
 
-- Service Planning & UX
-- Data Analysis & Visualization
-- AI-powered Services
-- Web / App Development
-- Public-sector Digital Projects
-- Video Editing & Storytelling
+</div>
 
-## Tech Stack & Tools
+---
+
+## 01 / Professional Profile
+
+공공시설 운영 및 행정 실무 경험을 바탕으로 사용자 중심의 디지털 서비스를 기획합니다. 데이터와 AI를 활용한 문제 해결, 앱·웹 구현, 보안 교육 콘텐츠 개발을 통해 현장의 요구와 기술을 연결하는 데 집중합니다.
+
+## 02 / Core Competencies
+
+| Domain | Focus |
+| :--- | :--- |
+| Public Service & Operations | 공공행정 지원 · 시설 운영 · 이용자 관리 · 프로그램 기획 및 운영 |
+| Digital Service Planning | 요구사항 분석 · UI/UX · 앱·웹 서비스 기획 및 구현 |
+| Data & AI | 데이터 분석 및 시각화 · AI 활용 서비스 |
+| Security & Content | 이메일 보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 |
+| Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
+
+## 03 / Selected Projects
+
+### Harvest Slot — Web Frontend Development
+
+수확 예측 정보를 연결하는 과수 농가 예약·직배송 서비스.
+
+- Flutter 기반 웹 프론트엔드 개발
+- FastAPI 백엔드와 REST API 연동
+
+[Web](https://github.com/AI-MegaStudy/smart_web) · [ML](https://github.com/AI-MegaStudy/smart_ml) · [DL](https://github.com/AI-MegaStudy/smart_dl) · [Documentation](https://github.com/AI-MegaStudy/smart_docs)
+
+### Nanji Parking — Team Lead
+
+난지한강공원 주차 현황 및 빈자리 예측 정보를 제공하는 앱·웹 팀 프로젝트.
+
+- 앱·웹 통합 개발 및 팀 일정 조율
+- ERD 작성 및 발표자료 제작
+
+[Web](https://github.com/AI-MegaStudy/nanji_web) · [App](https://github.com/AI-MegaStudy/nanji_app) · [Data](https://github.com/AI-MegaStudy/nanji_work)
+
+### BEC Security Training — Content Development
+
+이메일 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발. 내부 산출물은 공개하지 않습니다.
+
+### Public Facility Operations — Service Planning
+
+공공시설 운영 경험을 바탕으로 업무 개선 및 운영 지원 앱을 기획·개발했습니다.
+
+## 04 / Tech Stack & Tools
 
 기술은 프로젝트별로 사용 범위가 다르며, 아래는 여러 프로젝트에서 활용하거나 실습한 도구입니다.
 
@@ -46,51 +81,16 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
 
-**Creative Tools — Learning**
+## 05 / Portfolio
 
-![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-Learning-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
+실무 경험과 프로젝트별 역할, 서비스 구현 사례는 공식 포트폴리오에서 확인할 수 있습니다.
 
-## Featured Team Projects
-
-### Final Team Project — Harvest Slot
-
-수확 예측을 기반으로 과수 농가의 예약·직배송 과정을 연결하는 팀 프로젝트입니다.
-
-**My Role: Web Frontend Development**
-
-- Flutter 기반 웹 프론트엔드 개발
-- FastAPI 백엔드와 REST API 연동 작업
-
-**Project Repositories**
-- [smart_web](https://github.com/AI-MegaStudy/smart_web) — Flutter web frontend and FastAPI integration
-- [smart_ml](https://github.com/AI-MegaStudy/smart_ml) — Machine learning and data analysis
-- [smart_dl](https://github.com/AI-MegaStudy/smart_dl) — Deep-learning work
-- [smart_docs](https://github.com/AI-MegaStudy/smart_docs) — Project documentation
-
-### Nanji Hangang Park Parking Vacancy Prediction App & Web
-
-난지한강공원 주차장 빈자리 예측 앱·웹 프로젝트에서 팀장을 맡았습니다.
-
-**My Role: Team Lead**
-
-- 앱·웹 통합 개발 조율
-- ERD 작성 및 발표자료 제작
-- 앱·웹 프로젝트 진행 상황 조율
-
-**Project Repositories**
-- [nanji_web](https://github.com/AI-MegaStudy/nanji_web) — Flutter web dashboard
-- [nanji_app](https://github.com/AI-MegaStudy/nanji_app) — App repository
-- [nanji_work](https://github.com/AI-MegaStudy/nanji_work) — Data and notebook work
-
-## Portfolio Website
-
-**[Open Yeeun's Portfolio](https://portfolio-two-flax-79.vercel.app/)**
-
-## Currently Learning
-
-- Digital service planning and UX
-- Data-driven decision making
+**[Explore Full Portfolio ↗](https://portfolio-two-flax-79.vercel.app/)**
 
 ---
 
-*Learning, building, and improving one project at a time.*
+<div align="center">
+
+Yeeun Lee · Public Service & Digital Innovation
+
+</div>
