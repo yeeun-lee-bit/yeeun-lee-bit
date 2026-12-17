@@ -50,7 +50,7 @@
 
 ### BEC Security Training — Content Development
 
-이메일 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발. 내부 산출물은 공개하지 않습니다.
+보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발. 내부 산출물은 공개하지 않습니다.
 
 ### Public Facility Operations — Service Planning
 
