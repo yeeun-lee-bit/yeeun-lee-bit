@@ -1,34 +1,28 @@
-<div align="center">
+# Yeeun Lee
 
-# YEEUN LEE
+**Public Service Operations & Administration · Digital Service Planning**
 
-**Public Service · Digital Planning · Data & AI**
+공공서비스 운영·행정 실무와 디지털 프로젝트 경험을 바탕으로 사용자 중심의 서비스와 업무 개선을 고민합니다.
 
-*Connecting people, public services and technology.*
-
-현장을 이해하고, 기술을 연결하며, 더 나은 서비스를 설계합니다.
-
-[**Portfolio ↗**](https://portfolio-two-flax-79.vercel.app/)　·　[Professional Profile ↗](https://github.com/yeeun-lee-bit/yeeun-portfolio)
-
-</div>
+[Portfolio Website ↗](https://portfolio-two-flax-79.vercel.app/) · [Selected Works ↗](https://github.com/yeeun-lee-bit/yeeun-portfolio)
 
 ---
 
-## 01 / Professional Profile
+## About Me
 
 공공서비스 운영·행정 실무 경험을 바탕으로 사용자 중심의 디지털 서비스를 기획합니다. 데이터와 AI를 활용한 문제 해결, 앱·웹 구현, 보안 교육 콘텐츠 개발을 통해 현장의 요구와 기술을 연결하는 데 집중합니다.
 
-## 02 / Core Competencies
+## Professional Experience & Skills
 
 | Domain | Focus |
 | :--- | :--- |
 | Public Service & Operations | 행정 지원 · 시설 운영 · 이용자 관리 · 프로그램 기획 및 운영 |
 | Digital Service Planning | 요구사항 분석 · UI/UX · 앱·웹 서비스 기획 및 구현 |
 | Data & AI | 데이터 분석 및 시각화 · AI 활용 서비스 |
-| Security & Content | 정보보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 |
+| Security & Content | 보안 교육 콘텐츠 기획·개발 · 품질 검토 |
 | Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
 
-## 03 / Selected Projects
+## Featured Projects
 
 ### Harvest Slot — Web Frontend Development
 
@@ -50,13 +44,13 @@
 
 ### Security Awareness Training — Content Development
 
-보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발. 내부 산출물은 공개하지 않습니다.
+보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발. 
 
 ### Public Service Operations — Service Planning
 
 공공서비스 운영·행정 경험을 바탕으로 업무 개선 및 운영 지원 앱을 기획·개발했습니다.
 
-## 04 / Tech Stack & Tools
+## Tech Stack & Tools
 
 기술은 프로젝트별로 사용 범위가 다르며, 아래는 여러 프로젝트에서 활용하거나 실습한 도구입니다.
 
@@ -81,16 +75,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white)
 
-## 05 / Portfolio
-
-실무 경험과 프로젝트별 역할, 서비스 구현 사례는 공식 포트폴리오에서 확인할 수 있습니다.
-
-**[Explore Full Portfolio ↗](https://portfolio-two-flax-79.vercel.app/)**
-
 ---
 
-<div align="center">
-
-Yeeun Lee · Public Service & Digital Innovation
-
-</div>
+*Building practical services through collaboration, data and technology.*
