@@ -16,16 +16,16 @@
 
 ## 01 / Professional Profile
 
-공공시설 운영 및 행정 실무 경험을 바탕으로 사용자 중심의 디지털 서비스를 기획합니다. 데이터와 AI를 활용한 문제 해결, 앱·웹 구현, 보안 교육 콘텐츠 개발을 통해 현장의 요구와 기술을 연결하는 데 집중합니다.
+공공서비스 운영·행정 실무 경험을 바탕으로 사용자 중심의 디지털 서비스를 기획합니다. 데이터와 AI를 활용한 문제 해결, 앱·웹 구현, 보안 교육 콘텐츠 개발을 통해 현장의 요구와 기술을 연결하는 데 집중합니다.
 
 ## 02 / Core Competencies
 
 | Domain | Focus |
 | :--- | :--- |
-| Public Service & Operations | 공공행정 지원 · 시설 운영 · 이용자 관리 · 프로그램 기획 및 운영 |
+| Public Service & Operations | 행정 지원 · 시설 운영 · 이용자 관리 · 프로그램 기획 및 운영 |
 | Digital Service Planning | 요구사항 분석 · UI/UX · 앱·웹 서비스 기획 및 구현 |
 | Data & AI | 데이터 분석 및 시각화 · AI 활용 서비스 |
-| Security & Content | 이메일 보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 |
+| Security & Content | 정보보안 모의훈련 · 랜딩페이지 및 교육 콘텐츠 개발 |
 | Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
 
 ## 03 / Selected Projects
@@ -48,13 +48,13 @@
 
 [Web](https://github.com/AI-MegaStudy/nanji_web) · [App](https://github.com/AI-MegaStudy/nanji_app) · [Data](https://github.com/AI-MegaStudy/nanji_work)
 
-### BEC Security Training — Content Development
+### Security Awareness Training — Content Development
 
 보안 모의훈련 시나리오, 랜딩페이지 및 예방 교육 콘텐츠 기획·개발. 내부 산출물은 공개하지 않습니다.
 
-### Public Facility Operations — Service Planning
+### Public Service Operations — Service Planning
 
-공공시설 운영 경험을 바탕으로 업무 개선 및 운영 지원 앱을 기획·개발했습니다.
+공공서비스 운영·행정 경험을 바탕으로 업무 개선 및 운영 지원 앱을 기획·개발했습니다.
 
 ## 04 / Tech Stack & Tools
 
