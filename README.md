@@ -84,7 +84,7 @@
 
 ## Portfolio Website
 
-**[Open Yeeun's Portfolio](https://yeeun-portfolio-gamma.vercel.app/?utm_source=chatgpt.com)**
+**[Open Yeeun's Portfolio](https://portfolio-two-flax-79.vercel.app/)**
 
 ## Currently Learning
 
