@@ -16,10 +16,10 @@
 
 | Domain | Focus |
 | :--- | :--- |
-| Public Service & Operations | 행정 지원 · 시설 운영 · 이용자 관리 · 프로그램 기획 및 운영 |
+| Public Service & Operations | 공공행정 실무 · 서비스 운영 및 관리 · 이용자 관리 · 프로그램 기획·운영 |
 | Digital Service Planning | 요구사항 분석 · UI/UX · 앱·웹 서비스 기획 및 구현 |
 | Data & AI | 데이터 분석 및 시각화 · AI 활용 서비스 |
-| Security & Content | 보안 교육 콘텐츠 기획·개발 · HTML 기반 화면 구현 · 품질 검토 |
+| Security & Content | 보안 모의훈련 콘텐츠 기획·개발 · 랜딩페이지 개발 · 콘텐츠 품질 검토 |
 | Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
 
 ## Featured Projects
@@ -44,7 +44,7 @@
 
 ### Security Awareness Training — Content Development
 
-보안 모의훈련 시나리오 및 예방 교육 콘텐츠 기획·개발, HTML 기반 랜딩페이지 구현. 
+보안 모의훈련 시나리오 및 예방 교육 콘텐츠 기획·개발, 랜딩페이지 개발. 
 
 ### Public Service Operations — Service Planning
 
