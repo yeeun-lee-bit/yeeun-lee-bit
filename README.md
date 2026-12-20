@@ -1,8 +1,8 @@
 # Yeeun Lee
 
-**Public Service Operations & Administration · Digital Service Planning**
+**AI & Data · Digital Service Planning · Public Service Operations**
 
-공공서비스 운영·행정 실무와 디지털 프로젝트 경험을 바탕으로 사용자 중심의 서비스와 업무 개선을 고민합니다.
+AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·행정 실무에 연결하여 업무 개선과 사용자 중심의 서비스를 탐색합니다.
 
 [Portfolio Website ↗](https://portfolio-two-flax-79.vercel.app/) 
 
@@ -22,7 +22,7 @@
 | Security & Content | 보안 모의훈련 콘텐츠 기획·개발 · 랜딩페이지 개발 · 콘텐츠 품질 검토 |
 | Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
 
-## Featured Projects
+## Featured Team Projects
 
 ### Harvest Slot — Web Frontend Development
 
@@ -42,9 +42,11 @@
 
 [Web](https://github.com/AI-MegaStudy/nanji_web) · [App](https://github.com/AI-MegaStudy/nanji_app) · [Data](https://github.com/AI-MegaStudy/nanji_work)
 
-### Security Awareness Training — Content Development
+### Security Awareness Training — Content Development Internship
 
 보안 모의훈련 시나리오 및 예방 교육 콘텐츠 기획·개발, 랜딩페이지 개발. 
+
+## Professional Experience
 
 ### Public Service Operations — Service Planning
 
