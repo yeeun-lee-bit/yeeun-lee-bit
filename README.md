@@ -42,11 +42,11 @@ AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·�
 
 [Web](https://github.com/AI-MegaStudy/nanji_web) · [App](https://github.com/AI-MegaStudy/nanji_app) · [Data](https://github.com/AI-MegaStudy/nanji_work)
 
+## Professional Experience
+
 ### Security Awareness Training — Content Development Internship
 
 보안 모의훈련 시나리오 및 예방 교육 콘텐츠 기획·개발, 랜딩페이지 개발. 
-
-## Professional Experience
 
 ### Public Service Operations — Service Planning
 
