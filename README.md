@@ -22,6 +22,18 @@ AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·�
 | Security & Content | 보안 모의훈련 콘텐츠 기획·개발 · 랜딩페이지 개발 · 콘텐츠 품질 검토 |
 | Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
 
+## Featured Personal Project
+
+### DOITGO — Independent Development
+
+회원가입 없이 PDF 편집, 병합·분할, 서명, 문서 작성 및 검증을 지원하는 브라우저 기반 문서 워크스페이스.
+
+- 개인 기획·개발·배포 · 웹 서비스 공개 (Live Beta)
+- Next.js · React · TypeScript · PDF.js · pdf-lib · Cloudflare Pages
+- 모바일 앱 출시 예정
+
+[Live Service ↗](https://doitgo.pages.dev/)
+
 ## Featured Team Projects
 
 ### Harvest Slot — Web Frontend Development
@@ -65,7 +77,7 @@ AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·�
 
 **Web Fundamentals**
 
-HTML · CSS · JavaScript
+HTML · CSS · JavaScript · TypeScript · React · Next.js
 
 **Backend / Data / AI**
 
@@ -76,6 +88,9 @@ HTML · CSS · JavaScript
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
 **Web / Deployment / Collaboration**
+
+Cloudflare Pages · PDF.js · pdf-lib
+
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
