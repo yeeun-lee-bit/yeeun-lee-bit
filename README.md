@@ -108,4 +108,7 @@ Cloudflare Pages · PDF.js · pdf-lib
 
 ---
 
-*Building practical services through collaboration, data and technology.*
+<p align="center">
+  <strong>Think Human. Build Digital. Create Impact.</strong><br>
+  <sub>사람을 생각하고, 기술로 구현하며, 변화를 만듭니다.</sub>
+</p>
