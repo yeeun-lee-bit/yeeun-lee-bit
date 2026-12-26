@@ -4,7 +4,7 @@
 
 AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·행정 실무에 연결하여 업무 개선과 사용자 중심의 서비스를 탐색합니다.
 
-[Portfolio Website ↗](https://portfolio-two-flax-79.vercel.app/) 
+[Portfolio Website ↗](https://yeeun-lee.vercel.app/) 
 
 ---
 
@@ -42,7 +42,7 @@ AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·�
 - 양치 타이머 · 건강 관찰 기록 · 사진 비교 · 리포트
 - Next.js · React · TypeScript · Capacitor · Android
 
-[Live Demo ↗](https://dentipet.vercel.app/) · [Source Code](https://github.com/yeeun-lee-bit/pawsmile-app) · [Project Details](https://portfolio-two-flax-79.vercel.app/projects/pawsmile)
+[Live Demo ↗](https://dentipet.vercel.app/) · [Source Code](https://github.com/yeeun-lee-bit/pawsmile-app) · [Project Details](https://yeeun-lee.vercel.app/projects/pawsmile)
 
 ## Featured Team Projects
 
