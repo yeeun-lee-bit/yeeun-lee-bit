@@ -22,7 +22,7 @@ AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·�
 | Security & Content | 보안 모의훈련 콘텐츠 기획·개발 · 랜딩페이지 개발 · 콘텐츠 품질 검토 |
 | Project Collaboration | 팀 리딩 · 개발 조율 · 문서화 및 품질 검토 |
 
-## Featured Personal Project
+## Featured Personal Projects
 
 ### DOITGO — Independent Development
 
@@ -33,6 +33,16 @@ AI·데이터와 디지털 서비스 기획 경험을 공공서비스 운영·�
 - 모바일 앱 출시 예정
 
 [Live Service ↗](https://doitgo.pages.dev/)
+
+### PAWSMILE (포우스마일) — Independent Mobile App Development
+
+치위생 전공 지식을 바탕으로 반려견의 양치 습관 형성, 구강·건강 기록 및 동물병원 탐색을 지원하는 모바일 앱.
+
+- 개인 기획·UX/UI·개발·배포 · Android 출시 준비 중
+- 양치 타이머 · 건강 관찰 기록 · 사진 비교 · 리포트
+- Next.js · React · TypeScript · Capacitor · Android
+
+[Live Demo ↗](https://dentipet.vercel.app/) · [Source Code](https://github.com/yeeun-lee-bit/pawsmile-app) · [Project Details](https://portfolio-two-flax-79.vercel.app/projects/pawsmile)
 
 ## Featured Team Projects
 
