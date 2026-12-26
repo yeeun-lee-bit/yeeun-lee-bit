@@ -43,37 +43,6 @@
 
 [Live Demo](https://dentipet.vercel.app/) · [Source Code](https://github.com/yeeun-lee-bit/pawsmile-app) · [Project Details](https://yeeun-lee.vercel.app/projects/pawsmile)
 
-### PREALIO (프리얼리오) — 실전 모의면접 시뮬레이터
-
-실사형 가상 면접관, 화상·3D 면접실 및 현실적인 돌발 상황을 활용해 실제 면접의 흐름을 미리 연습하는 웹 서비스.
-
-- **역할:** 개인 기획 · UX/UI · 개발 · 배포
-- **기능:** 화상·전화·대화형 모의면접 · 3D 면접실 · 시나리오 · 규칙 기반 꼬리질문 · 답변 복기
-- **기술:** Next.js · React · TypeScript · Three.js · Web Speech API · MediaRecorder
-- **상태:** 웹 체험 공개 · 실시간 다중 사용자 면접방은 미지원
-
-[Live Demo](https://intervme.vercel.app/) · [Interview Practice](https://intervme.vercel.app/meet)
-
-## Other Personal Projects · 개발 중인 개인 프로젝트
-
-### FAWEVER (포에버) — 반려동물 평생 건강수첩
-
-강아지·고양이의 진료 및 일상 건강기록을 관리하는 개인 건강수첩.
-
-- **역할:** 개인 기획 · 서비스 설계 · 개발
-- **기술:** Next.js · React · TypeScript · IndexedDB · 문서 인식 및 기록 검색
-- **상태:** 개발 중 · 공개 배포 미확인
-
-### MedOps Intelligence (메드옵스 인텔리전스) — 의료기관 운영 분석
-
-의료기관의 부서별 운영지표를 집계하고 보고서 초안 작성을 돕는 데이터 분석 프로토타입.
-
-- **역할:** 개인 기획 · 데이터 설계 · 개발
-- **기술:** Python · SQLite · HTML/CSS · JavaScript
-- **상태:** 비공개 저장소에서 개발 중
-
-[Project Details](https://yeeun-lee.vercel.app/projects/medops-intelligence)
-
 ## Featured Team Projects · 대표 팀 프로젝트
 
 ### Hannun Health (한눈) — 건강정보·병원 탐색 앱
@@ -96,7 +65,7 @@
 
 [Web](https://github.com/AI-MegaStudy/smart_web) · [ML](https://github.com/AI-MegaStudy/smart_ml) · [DL](https://github.com/AI-MegaStudy/smart_dl) · [Documentation](https://github.com/AI-MegaStudy/smart_docs) · [Project Details](https://yeeun-lee.vercel.app/projects/harvest-slot)
 
-### Nanji Parking (한강주차장) — 주차 현황 및 혼잡 예측 서비스
+### JARINANJI (자리난지) — 주차 현황 및 혼잡 예측 서비스
 
 난지한강공원 주차 현황과 시간대별 혼잡 예측을 제공하는 앱·웹 서비스.
 
