@@ -13,7 +13,7 @@
 | 분야 | 주요 경험 |
 | :--- | :--- |
 | Public Service & Operations | 공공시설 운영·행정 지원 · 이용자 관리 · 프로그램 운영 · 업무 개선 |
-| Healthcare Domain | 치위생·보건의료 도메인 이해 · 건강관리 서비스 기획 |
+| Healthcare Domain | 보건의료 도메인 이해 · 건강관리 서비스 기획 |
 | Digital Service Planning | 문제 정의 · 요구사항 분석 · UI/UX 설계 · 앱·웹 개발 및 배포 |
 | Data & AI | 데이터 분석·시각화 · 예측 모델 활용 · 서비스 연동 |
 | Security & Content | 보안 모의훈련 시나리오 · 랜딩페이지 · 예방 교육 콘텐츠 기획·개발 |
