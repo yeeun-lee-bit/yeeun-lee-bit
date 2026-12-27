@@ -19,10 +19,6 @@
 | Security & Content | 보안 모의훈련 시나리오 · 랜딩페이지 · 예방 교육 콘텐츠 기획·개발 |
 | Project Collaboration | 팀 리딩 · 일정 및 개발 조율 · 문서화 · 품질 검토 |
 
-## LY Products · 개인 서비스 브랜드
-
-[**LY Products**](https://github.com/LY-Products)는 직접 기획·개발한 앱과 웹 서비스의 출시 및 운영을 위한 GitHub 조직입니다. 실험 프로젝트와 운영 제품을 구분하여 관리합니다.
-
 ## Featured Personal Projects · 대표 개인 프로젝트
 
 ### DOITGO (두잇고) — 문서 워크스페이스
