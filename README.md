@@ -23,25 +23,25 @@
 
 ### DOITGO (두잇고) — 문서 워크스페이스
 
-회원가입이나 별도 프로그램 설치 없이 PDF, HWP/HWPX, Excel 등 일상적인 문서 작업을 브라우저에서 처리하는 서비스.
+회원가입이나 별도 프로그램 설치 없이 PDF, HWP/HWPX, Excel 등 일상적인 문서 작업을 처리하는 웹·모바일 문서 서비스.
 
 - **역할:** 개인 기획 · UX/UI · 개발 · 배포
 - **기능:** PDF 편집·병합·분할 · 전자서명 · 문서 작성·검증 · 한글 및 스프레드시트 편집
 - **기술:** Next.js · React · TypeScript · PDF.js · pdf-lib · IndexedDB · Cloudflare Pages
 - **상태:** 웹 배포 완료 · 모바일 앱 출시 준비
 
-[Live Demo](https://doitgo.pages.dev/) · [Source Code](https://github.com/yeeun-lee-bit/doitgo-web) · [Project Details](https://yeeun-lee.vercel.app/projects/doitgo)
+[Web Demo (웹 체험)](https://doitgo.pages.dev/) · [App Preview (앱 체험)](https://doitgo-app.vercel.app/mobile-preview.html) · [Source Code](https://github.com/LY-Products/doitgo-web) · [Project Details](https://yeeun-lee.vercel.app/projects/doitgo)
 
-### PAWSMILE (포우스마일) — 반려견 구강건강 관리 앱
+### PAWSMILE (포우스마일) — 반려견 구강건강 관리 웹·앱
 
-보건 분야의 이해를 기반으로 보호자의 반려견 양치 습관 형성과 구강·건강 기록을 돕는 모바일 서비스.
+보건 분야의 이해를 기반으로 보호자의 반려견 양치 습관 형성과 구강·건강 기록을 돕는 웹·모바일 서비스.
 
 - **역할:** 개인 기획 · UX/UI · 개발 · 배포
 - **기능:** 양치 타이머 · 구강 사진 비교 · 건강 관찰 기록 · 통계 · 동물병원 탐색
 - **기술:** Next.js · React · TypeScript · Capacitor · IndexedDB · Android
 - **상태:** 웹 체험 공개 · Android 정식 출시 준비
 
-[Live Demo](https://dentipet.vercel.app/) · [Source Code](https://github.com/yeeun-lee-bit/pawsmile-app) · [Project Details](https://yeeun-lee.vercel.app/projects/pawsmile)
+[Web Demo (웹 체험)](https://pawsmile-web.pages.dev/) · [App Preview (앱 체험)](https://dentipet.vercel.app/) · [Source Code](https://github.com/LY-Products/pawsmile-app) · [Project Details](https://yeeun-lee.vercel.app/projects/pawsmile)
 
 ## Featured Team Projects · 대표 팀 프로젝트
 
