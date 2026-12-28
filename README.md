@@ -30,7 +30,7 @@
 - **기술:** Next.js · React · TypeScript · PDF.js · pdf-lib · IndexedDB · Cloudflare Pages
 - **상태:** 웹 배포 완료 · 모바일 앱 출시 준비
 
-[Web Demo (웹 체험)](https://doitgo.pages.dev/) · [App Preview (앱 체험)](https://doitgo-app.vercel.app/mobile-preview.html) · [Source Code](https://github.com/LY-Products/doitgo-web) · [Project Details](https://yeeun-lee.vercel.app/projects/doitgo)
+[Web Demo (웹 체험)](https://doitgo.pages.dev/) · [App Preview (앱 체험)](https://doitgo-app.vercel.app/mobile-preview.html) · [Project Details](https://yeeun-lee.vercel.app/projects/doitgo)
 
 ### PAWSMILE (포우스마일) — 반려견 구강건강 관리 웹·앱
 
@@ -41,7 +41,7 @@
 - **기술:** Next.js · React · TypeScript · Capacitor · IndexedDB · Android
 - **상태:** 웹 체험 공개 · Android 정식 출시 준비
 
-[Web Demo (웹 체험)](https://pawsmile-web.pages.dev/) · [App Preview (앱 체험)](https://dentipet.vercel.app/) · [Source Code](https://github.com/LY-Products/pawsmile-app) · [Project Details](https://yeeun-lee.vercel.app/projects/pawsmile)
+[Web Demo (웹 체험)](https://pawsmile-web.pages.dev/) · [App Preview (앱 체험)](https://dentipet.vercel.app/) · [Project Details](https://yeeun-lee.vercel.app/projects/pawsmile)
 
 ## Featured Team Projects · 대표 팀 프로젝트
 
