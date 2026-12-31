@@ -1,5 +1,7 @@
 # Yeeun Lee · 이예은
 
+![Public Service](https://img.shields.io/badge/Public%20Service-475569?style=flat-square) ![Digital Planning](https://img.shields.io/badge/Digital%20Planning-2563EB?style=flat-square) ![Data & AI](https://img.shields.io/badge/Data%20%26%20AI-0F766E?style=flat-square) ![Status: Profile](https://img.shields.io/badge/Status%3A%20Profile-64748B?style=flat-square)
+
 **Public Service Operations · Digital Service Planning · Data & AI**
 
 공공서비스 운영·행정 및 보건의료 분야의 경험을 바탕으로 현장의 문제를 발견하고, 데이터와 디지털 기술을 활용해 사용자 중심의 서비스를 기획·개발합니다.
